@@ -6,4 +6,6 @@
 
 ##### Roadmap
 
-1. 
+1. Learn Phase
+2. Build Phase
+3. Deploy Phase
