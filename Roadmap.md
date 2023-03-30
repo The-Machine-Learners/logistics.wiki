@@ -4,6 +4,7 @@
 
 ## Resources:
 - [ML Introductory Book](http://neuralnetworksanddeeplearning.com/)
+- https://www.freecodecamp.org/learn/scientific-computing-with-python/#python-for-everybody
 - 
 
 ### Progress Made:
@@ -19,7 +20,8 @@ These are the checkpoints we hope to reach by the end of a week.
 * Finish  
 
 #### Naman:
-* Finish Chapter 1.
+* Finish Chapter 1 of the NN book.
+* Learn some basic python workflows.
 
 
 ##### Roadmap
