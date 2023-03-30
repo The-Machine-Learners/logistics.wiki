@@ -5,7 +5,7 @@
 ## Resources:
 - [ML Introductory Book](http://neuralnetworksanddeeplearning.com/)
 - https://www.freecodecamp.org/learn/scientific-computing-with-python/#python-for-everybody
-- 
+- https://www.youtube.com/watch?v=eWRfhZUzrAc
 
 ### Progress Made:
 This is just brief info to keep track of where we are in the learning journey.
